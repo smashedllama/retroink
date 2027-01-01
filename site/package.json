@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "dev": "node scripts/sync_site_assets.mjs && astro dev --host",
+    "dev": "node scripts/sync_site_assets.mjs && astro dev",
     "build": "node scripts/sync_site_assets.mjs && astro build",
     "preview": "astro preview"
   },
