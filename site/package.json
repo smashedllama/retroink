@@ -8,7 +8,7 @@
     "@astrojs/check": "^0.9.12",
     "@astrojs/markdown-remark": "^7.4.0",
     "@fontsource-variable/jetbrains-mono": "^5.2.8",
-    "astro": "^7.5.5",
+    "astro": "^7.5.8",
     "esbuild": "^0.28.2",
     "remark-github-blockquote-alert": "^2.1.0",
     "typescript": "^5.6.0"
